@@ -11,3 +11,11 @@ User profile management (CRUD) backed by MySQL.
 ```bash
 ./mvnw spring-boot:run
 ```
+
+## Configuration
+
+Set these environment variables before running:
+
+- `DB_PASSWORD`: MySQL password
+- `DB_USERNAME`: MySQL user (defaults to `root`)
+
